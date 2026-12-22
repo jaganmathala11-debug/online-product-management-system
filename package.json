@@ -1,0 +1,22 @@
+{
+  "name": "online-product-management-system",
+  "private": true,
+  "version": "1.0.0",
+  "description": "L5. Online Product Management System",
+  "author": "Jagan Mathala (24KD5A0705)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "lucide-react": "^1.95.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.4.0",
+    "vite": "^8.4.5"
+  }
+}
