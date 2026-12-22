@@ -1145,7 +1145,7 @@ tbody tr:hover {
 }
 
 /* ---------- Tablet ---------- */
-@media (max-width: 1240px) {
+@media (max-width: 1400px) {
   .stats {
     grid-template-columns: 1fr 1fr;
   }

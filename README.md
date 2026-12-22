@@ -2,6 +2,7 @@
 
 - **Name:** Jagan Mathala
 - **Roll No.:** 24KD5A0705
+- **Live app:** https://online-product-management-system.vercel.app
 
 A React dashboard to add, update, delete, search and display products. It uses the
 [DummyJSON Products API](https://dummyjson.com/products), `useState`, `useEffect` and `useReducer`.
